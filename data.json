@@ -61,8 +61,8 @@
    "created": 17
   },
   "canele": {
-   "name": "Канеле",
-   "desc": "где попробовать канеле",
+   "name": "Каннели",
+   "desc": "",
    "created": 20
   }
  },
@@ -573,6 +573,7 @@
    "tags": [],
    "lists": [
     "budget",
+    "canele",
     "expo"
    ],
    "log": [],
@@ -1022,6 +1023,41 @@
    "mine": "",
    "rating": 0,
    "created": 150
+  },
+  "p51": {
+   "name": "Е.Кино",
+   "cat": "culture",
+   "addr": "кинотеатр",
+   "lat": null,
+   "lng": null,
+   "status": "want",
+   "tags": [],
+   "lists": [
+    "canele",
+    "cinema"
+   ],
+   "log": [],
+   "mine": "Во время фильма приносят блюда из этого фильма",
+   "rating": 0,
+   "created": 151
+  },
+  "p52": {
+   "name": "Оранжерея",
+   "cat": "walk",
+   "addr": "",
+   "lat": null,
+   "lng": null,
+   "status": "want",
+   "tags": [
+    "уточнить"
+   ],
+   "lists": [
+    "canele"
+   ],
+   "log": [],
+   "mine": "",
+   "rating": 0,
+   "created": 152
   }
  },
  "reels": {
