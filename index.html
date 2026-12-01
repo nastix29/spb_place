@@ -400,7 +400,7 @@ function detailHTML(id){
     <div class="dcat"><span class="cpill"><span class="dot" style="background:${c.c}"></span>${c.n}</span></div>
     <h2 class="dname">${esc(p.name)}</h2>
     ${p.addr?`<div class="daddr">${esc(p.addr)}</div>`:''}
-    <div class="dacts"><a class="btn white" href="${ymaps(p)}" target="_blank" rel="noopener">яндекс карты ↗</a>${p.url?`<a class="btn white" href="${esc(p.url)}" target="_blank" rel="noopener">сайт ↗</a>`:''}</div>
+    <div class="dacts"><a class="btn white" href="${ymaps(p)}" target="_blank" rel="noopener">яндекс карты ↗</a>${p.url?`<a class="btn white" href="${esc(p.url)}" target="_blank" rel="noopener">${/instagram\.com/.test(p.url)?'инстаграм':'сайт'} ↗</a>`:''}</div>
   </div>
   ${media.length||(w&&assets)?`<div class="gal">${media.map((m,i)=>`<div class="gi">${m.t==='v'?`<video src="${murl(m)}" playsinline controls preload="metadata"></video>`:`<img src="${murl(m)}" loading="lazy" alt="">`}${w?`<button class="x" data-act="media-del" data-v="${i}">×</button>`:''}</div>`).join('')}
     ${w&&assets?`<div class="gi add" data-act="upload"><div><b>+</b>${uploading?'загружаю…':'фото / видео'}</div></div>`:''}</div>`:''}
